@@ -2,13 +2,13 @@
 
 <h1 align="center">AzerothQuest Quest Pack</h1>
 
-<p align="center">105 new quests for AzerothCore (WotLK 3.3.5a) in the zones where the levelling route runs thin.<br>
+<p align="center">110 new quests for AzerothCore (WotLK 3.3.5a) in the zones where the levelling route runs thin.<br>
 They scale with the player, stay within each zone's levels, and are themed after their zone and giver.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/AzerothCore-module-1f6feb" alt="AzerothCore module">
   <img src="https://img.shields.io/badge/WotLK-3.3.5a-8b5cf6" alt="WotLK 3.3.5a">
-  <img src="https://img.shields.io/badge/quests-105-2f6b3a" alt="105 quests">
+  <img src="https://img.shields.io/badge/quests-110-2f6b3a" alt="110 quests">
   <img src="https://img.shields.io/badge/license-AGPL--3.0-b8862b" alt="AGPL-3.0">
   <a href="https://github.com/Tntdruid"><img src="https://img.shields.io/badge/author-Tntdruid-c0392b?logo=github" alt="Author: Tntdruid"></a>
 </p>
@@ -18,12 +18,12 @@ Author: Tntdruid
 
 ## What it adds
 
-- **105 quests** (IDs 900001-900105) in 20 zones of the Eastern Kingdoms and Kalimdor, for both factions where the
+- **110 quests** (IDs 900001-900110) in 20 zones of the Eastern Kingdoms and Kalimdor, for both factions where the
   zone has a hub for each, from quest givers already standing there.
 - **Scaling**: every quest has the player's level (QuestLevel -1), with XP and money by level
   (`RewardXPDifficulty` 5, `RewardMoneyDifficulty` 5 from `quest_money_reward`). MinLevel and MaxLevel keep each
   quest within its zone's levels.
-- **Group friendly quest items** (items 900001-900032): quest-required, and multi-drop, so everyone in the group
+- **Group friendly quest items** (items 900001-900034): quest-required, and multi-drop, so everyone in the group
   with the quest loots their own from each kill. Playerbots included.
 - **World map areas** (`quest_poi`): where to kill or loot, and where to hand in, as for the game's own quests.
 - Only mobs no other quest uses (or uses only for a drop), so the pack adds content instead of competing with it.
@@ -222,7 +222,7 @@ python tools/build_quest_pack.py tools/specs/western_plaguelands.py data/sql/db-
 
 </details>
 
-### Kalimdor (40 quests)
+### Kalimdor (45 quests)
 
 <details>
 <summary><b>Darkshore</b> &nbsp;·&nbsp; 6 quests &nbsp;·&nbsp; levels 12-22</summary>
@@ -265,12 +265,17 @@ python tools/build_quest_pack.py tools/specs/western_plaguelands.py data/sql/db-
 </details>
 
 <details>
-<summary><b>Ashenvale</b> &nbsp;·&nbsp; 3 quests &nbsp;·&nbsp; levels 18-31</summary>
+<summary><b>Ashenvale</b> &nbsp;·&nbsp; 8 quests &nbsp;·&nbsp; levels 18-31</summary>
 
 | Quest | Giver | Faction | Levels |
 |---|---|---|:---:|
 | **Crawlers of Zoram** <sub>900050</sub> | Je\'neu Sancrea | 🔴 Horde | 18-25 |
 | **Shadowhorn Antlers** <sub>900049</sub> | Mastok Wrilehiss | 🔴 Horde | 20-29 |
+| **Thistlefur Shamans** <sub>900106</sub> | Sentinel Thenysil | 🔵 Alliance | 21-27 |
+| **Howlers in the Night** <sub>900107</sub> | Shindrell Swiftfire | 🔵 Alliance | 21-27 |
+| **The Laughing Sisters** <sub>900108</sub> | Pelturas Whitemoon | 🔵 Alliance | 22-27 |
+| **Shapers of Shadethicket** <sub>900109</sub> | Raene Wolfrunner | 🔵 Alliance | 22-27 |
+| **Venomspitter Glands** <sub>900110</sub> | Faldreas Goeth'Shael | 🔵 Alliance | 22-28 |
 | **Shadethicket Uprising** <sub>900048</sub> | Senani Thunderheart | 🔴 Horde | 23-31 |
 
 </details>
