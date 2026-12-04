@@ -273,7 +273,7 @@ python tools/build_quest_pack.py tools/specs/western_plaguelands.py data/sql/db-
 | **Shadowhorn Antlers** <sub>900049</sub> | Mastok Wrilehiss | 🔴 Horde | 20-29 |
 | **Thistlefur Shamans** <sub>900106</sub> | Sentinel Thenysil | 🔵 Alliance | 21-27 |
 | **Howlers in the Night** <sub>900107</sub> | Shindrell Swiftfire | 🔵 Alliance | 21-27 |
-| **The Laughing Sisters** <sub>900108</sub> | Pelturas Whitemoon | 🔵 Alliance | 22-27 |
+| **Felslayers of Ashenvale** <sub>900108</sub> | Pelturas Whitemoon | 🔵 Alliance | 22-27 |
 | **Shapers of Shadethicket** <sub>900109</sub> | Raene Wolfrunner | 🔵 Alliance | 22-27 |
 | **Venomspitter Glands** <sub>900110</sub> | Faldreas Goeth'Shael | 🔵 Alliance | 22-28 |
 | **Shadethicket Uprising** <sub>900048</sub> | Senani Thunderheart | 🔴 Horde | 23-31 |
